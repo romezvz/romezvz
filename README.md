@@ -1,18 +1,26 @@
-# Hi There 🐺
+# Jose Romero · romezvz
 
-_✌🏻 developer | athlete | dreamer 🖤 1% better every day 🪐 Barcelona, Spain._
+**Developer. Athlete. Creator.** Barcelona, Spain.
 
-## My Content 🚀
+I build small, focused apps, train for HYROX, and share honest lessons from the work behind both.
 
-_If you like what I do, visit my website and share my content, you can also follow me on my networks to be aware of new publications and interesting projects that I will be developing._
+→ **[romezvz.com](https://romezvz.com)**
 
-Made with 💖 by - [Jose Romero](https://romezvz.com/)
+## Apps
 
-### Social networks
+| | |
+|---|---|
+| **[PROOF](https://proof.romezvz.com)** | Your run, turned into artwork. Turn distance, time and pace into a clean typographic design for your photos and stories. |
+| **[AXIS](https://axis.romezvz.com)** | One thing at a time. A minimal focus timer with ambient sound and quick notes. |
+| **[LORE](https://lore.romezvz.com)** | A little space for yourself. Name how you feel, think about one question, or play without goals. |
 
-* **LinkedIn** - *Professional developer profile* - [@romezvz](https://www.linkedin.com/in/romezvz/) 💼
-* **GitHub** - *Repositories of my latest projects* - [@romezvz](https://github.com/romezvz) 💻
-* **Instagram** - *Documenting my journey* - [@romezvz](https://www.instagram.com/romezvz/) 🎞️
-* **Twitter** - *Random comments and more* - [@romezvz](https://twitter.com/romezvz) ✒️
-* **Threads** - *More pics and life* - [@romezvz](https://www.threads.com/@romezvz) 🗿
-* **Strava** - *One of my personal hobbies* - [@romezvz](https://www.strava.com/athletes/165467449) 💪
+Free, private and local-first: no accounts, no tracking, everything stays in your browser.
+
+## Other work
+
+- **[NOX Graphite](https://marketplace.visualstudio.com/items?itemName=romezvz.nox-graphite)** · A minimal, expressive theme for Visual Studio Code.
+- **[RØVE Run Club](https://rove.romezvz.com)** · Another Fucking Run Club. RØVE is the movement.
+
+## Elsewhere
+
+[LinkedIn](https://www.linkedin.com/in/romezvz/) · [Instagram](https://www.instagram.com/romezvz/) · [Strava](https://www.strava.com/athletes/165467449) · [Contact](https://romezvz.com/contact)
