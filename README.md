@@ -1,48 +1,58 @@
-# Hey, I'm Jose. 🐺
+<h1 align="center">Hey, I'm Jose. 🐺</h1>
 
-**Developer. Athlete. Creator.**
+<h3 align="center">Developer. Athlete. Creator.</h3>
 
-Senior Frontend Developer & Independent Maker.  
-Barcelona, Spain.
+<p align="center">
+  Senior Frontend Developer & Independent Maker.<br>
+  Barcelona, Spain.
+</p>
+
+<p align="center">
+  <a href="https://romezvz.com"><strong>romezvz.com</strong></a>
+</p>
+
+---
 
 I build focused apps, train for HYROX, and share honest lessons from the work behind both.
 
-**[romezvz.com ↗](https://romezvz.com)**
-
----
-
 ## Independent Apps.
 
-Small, private tools built from real training and everyday problems.
+Small, private tools for performance, focus and wellbeing.
 
-| App | Description |
-| :--- | :--- |
-| **[PROOF ↗](https://proof.romezvz.com)** | Your run, turned into artwork. |
-| **[AXIS ↗](https://axis.romezvz.com)** | One thing at a time. |
-| **[LORE ↗](https://lore.romezvz.com)** | A little space for yourself. |
+**[PROOF](https://proof.romezvz.com)** · Performance  
+Your run, turned into artwork. Create typographic designs from your running data.
 
-*Performance · Focus · Wellbeing*
+**[AXIS](https://axis.romezvz.com)** · Focus  
+One thing at a time. A minimal focus timer with ambient sound and quick notes.
 
-Free. Private. Local-first.
+**[LORE](https://lore.romezvz.com)** · Wellbeing  
+A little space for yourself. Feel, reflect and play.
+
+*Free. Private. Local-first.*
 
 ## Selected Creations.
 
-**[NOX Graphite ↗](https://marketplace.visualstudio.com/items?itemName=romezvz.nox-graphite)**  
-A minimal, expressive theme for Visual Studio Code.
+**[NOX Graphite](https://marketplace.visualstudio.com/items?itemName=romezvz.nox-graphite)**  
+Minimal interface. Expressive syntax.
 
-**[RØVE Run Club ↗](https://rove.romezvz.com)**  
+**[RØVE Run Club](https://rove.romezvz.com)**  
 Another Fucking Run Club. RØVE is the movement.
-
-## Build, train and live better.
-
-**Developer** — Build. Solve. Improve.  
-**Athlete** — Run. Lift. HYROX.  
-**Creator** — Design. Make. Share.
-
-Different disciplines, same mindset: consistency over perfection.
 
 ---
 
-[Website](https://romezvz.com) · [LinkedIn](https://www.linkedin.com/in/romezvz/) · [Instagram](https://www.instagram.com/romezvz/) · [Strava](https://www.strava.com/athletes/165467449) · [Contact](https://romezvz.com/contact)
+<h3 align="center">Build, train and live better.</h3>
 
-*1% better every day.* 🖤
+<p align="center">
+  BUILD · SOLVE · IMPROVE<br>
+  RUN · LIFT · HYROX<br>
+  DESIGN · MAKE · SHARE
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/romezvz/">LinkedIn</a> ·
+  <a href="https://www.instagram.com/romezvz/">Instagram</a> ·
+  <a href="https://www.strava.com/athletes/165467449">Strava</a> ·
+  <a href="https://romezvz.com/contact">Contact</a>
+</p>
+
+<p align="center"><i>1% better every day.</i> 🖤</p>
