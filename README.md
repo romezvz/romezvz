@@ -8,28 +8,55 @@ I build focused apps, train for HYROX and believe in getting 1% better every day
 </p>
 
 <p align="center">
-<a href="https://romezvz.com"><img src="https://img.shields.io/badge/Website-242424?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a>
-<a href="https://www.linkedin.com/in/romezvz/"><img src="https://img.shields.io/badge/LinkedIn-242424?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="https://www.instagram.com/romezvz/"><img src="https://img.shields.io/badge/Instagram-242424?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a>
-<a href="https://www.strava.com/athletes/165467449"><img src="https://img.shields.io/badge/Strava-242424?style=flat-square&logo=strava&logoColor=white" alt="Strava"></a>
+<a href="https://romezvz.com"><img src="https://img.shields.io/badge/Website-242424?style=flat&logo=googlechrome&logoColor=white" alt="Website"></a>
+&nbsp;
+<a href="https://www.linkedin.com/in/romezvz/"><img src="https://img.shields.io/badge/in-LinkedIn-242424?style=flat&labelColor=242424" alt="LinkedIn"></a>
+&nbsp;
+<a href="https://www.instagram.com/romezvz/"><img src="https://img.shields.io/badge/Instagram-242424?style=flat&logo=instagram&logoColor=white" alt="Instagram"></a>
+&nbsp;
+<a href="https://www.strava.com/athletes/165467449"><img src="https://img.shields.io/badge/Strava-242424?style=flat&logo=strava&logoColor=white" alt="Strava"></a>
 </p>
 
-### Independent Apps.
+<br>
 
-- **[PROOF](https://proof.romezvz.com)** — Your run, turned into artwork.
-- **[AXIS](https://axis.romezvz.com)** — One thing at a time.
-- **[LORE](https://lore.romezvz.com)** — A little space for yourself.
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-*Free. Private. Local-first.*
+<h3>Independent Apps.</h3>
 
-### Selected Creations.
-
-- **[NOX Graphite](https://marketplace.visualstudio.com/items?itemName=romezvz.nox-graphite)** — Minimal interface. Expressive syntax.
-- **[RØVE Run Club](https://rove.romezvz.com)** — Another Fucking Run Club.
-
----
-
-<p align="center">
-<strong>Build, train and live better.</strong><br>
-<sub>1% better every day. 🖤</sub>
+<p>
+<strong><a href="https://proof.romezvz.com">PROOF</a></strong><br>
+Your run, turned into artwork.
 </p>
+
+<p>
+<strong><a href="https://axis.romezvz.com">AXIS</a></strong><br>
+One thing at a time.
+</p>
+
+<p>
+<strong><a href="https://lore.romezvz.com">LORE</a></strong><br>
+A little space for yourself.
+</p>
+
+<sub><i>Free. Private. Local-first.</i></sub>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>Selected Creations.</h3>
+
+<p>
+<strong><a href="https://marketplace.visualstudio.com/items?itemName=romezvz.nox-graphite">NOX Graphite</a></strong><br>
+Minimal interface. Expressive syntax.
+</p>
+
+<p>
+<strong><a href="https://rove.romezvz.com">RØVE Run Club</a></strong><br>
+Another Fucking Run Club.
+</p>
+
+</td>
+</tr>
+</table>
