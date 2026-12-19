@@ -3,56 +3,33 @@
 <h3 align="center">Developer. Athlete. Creator.</h3>
 
 <p align="center">
-  Senior Frontend Developer & Independent Maker.<br>
-  Barcelona, Spain.
+Senior Frontend Developer & Independent Maker.<br>
+I build focused apps, train for HYROX and believe in getting 1% better every day.
 </p>
 
 <p align="center">
-  <a href="https://romezvz.com"><strong>romezvz.com</strong></a>
+<a href="https://romezvz.com"><img src="https://img.shields.io/badge/Website-242424?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a>
+<a href="https://www.linkedin.com/in/romezvz/"><img src="https://img.shields.io/badge/LinkedIn-242424?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://www.instagram.com/romezvz/"><img src="https://img.shields.io/badge/Instagram-242424?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a>
+<a href="https://www.strava.com/athletes/165467449"><img src="https://img.shields.io/badge/Strava-242424?style=flat-square&logo=strava&logoColor=white" alt="Strava"></a>
 </p>
 
----
+### Independent Apps.
 
-I build focused apps, train for HYROX, and share honest lessons from the work behind both.
-
-## Independent Apps.
-
-Small, private tools for performance, focus and wellbeing.
-
-**[PROOF](https://proof.romezvz.com)** · Performance  
-Your run, turned into artwork. Create typographic designs from your running data.
-
-**[AXIS](https://axis.romezvz.com)** · Focus  
-One thing at a time. A minimal focus timer with ambient sound and quick notes.
-
-**[LORE](https://lore.romezvz.com)** · Wellbeing  
-A little space for yourself. Feel, reflect and play.
+- **[PROOF](https://proof.romezvz.com)** — Your run, turned into artwork.
+- **[AXIS](https://axis.romezvz.com)** — One thing at a time.
+- **[LORE](https://lore.romezvz.com)** — A little space for yourself.
 
 *Free. Private. Local-first.*
 
-## Selected Creations.
+### Selected Creations.
 
-**[NOX Graphite](https://marketplace.visualstudio.com/items?itemName=romezvz.nox-graphite)**  
-Minimal interface. Expressive syntax.
-
-**[RØVE Run Club](https://rove.romezvz.com)**  
-Another Fucking Run Club. RØVE is the movement.
+- **[NOX Graphite](https://marketplace.visualstudio.com/items?itemName=romezvz.nox-graphite)** — Minimal interface. Expressive syntax.
+- **[RØVE Run Club](https://rove.romezvz.com)** — Another Fucking Run Club.
 
 ---
 
-<h3 align="center">Build, train and live better.</h3>
-
 <p align="center">
-  BUILD · SOLVE · IMPROVE<br>
-  RUN · LIFT · HYROX<br>
-  DESIGN · MAKE · SHARE
+<strong>Build, train and live better.</strong><br>
+<sub>1% better every day. 🖤</sub>
 </p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/romezvz/">LinkedIn</a> ·
-  <a href="https://www.instagram.com/romezvz/">Instagram</a> ·
-  <a href="https://www.strava.com/athletes/165467449">Strava</a> ·
-  <a href="https://romezvz.com/contact">Contact</a>
-</p>
-
-<p align="center"><i>1% better every day.</i> 🖤</p>
