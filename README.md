@@ -14,7 +14,7 @@ I build focused apps, train for HYROX and believe in getting 1% better every day
 <h3 align="center">Independent Apps.</h3>
 
 <p align="center">
-<a href="https://proof.romezvz.com"><strong>PROOF</strong></a>&nbsp;Performance&emsp;&emsp;<a href="https://axis.romezvz.com"><strong>AXIS</strong></a>&nbsp;Focus&emsp;&emsp;<a href="https://lore.romezvz.com"><strong>LORE</strong></a>&nbsp;Wellbeing
+<a href="https://proof.romezvz.com"><img src="assets/cards/proof.svg" width="248" alt="PROOF — Performance"></a><a href="https://axis.romezvz.com"><img src="assets/cards/axis.svg" width="248" alt="AXIS — Focus"></a><a href="https://lore.romezvz.com"><img src="assets/cards/lore.svg" width="248" alt="LORE — Wellbeing"></a>
 <br>
 <sub><i>Free. Private. Local-first.</i></sub>
 </p>
@@ -22,5 +22,5 @@ I build focused apps, train for HYROX and believe in getting 1% better every day
 <h3 align="center">Selected Creations.</h3>
 
 <p align="center">
-<a href="https://marketplace.visualstudio.com/items?itemName=romezvz.nox-graphite"><strong>NOX&nbsp;Graphite</strong></a>&nbsp;VS&nbsp;Code&nbsp;Theme&emsp;&emsp;<a href="https://rove.romezvz.com"><strong>RØVE&nbsp;Run&nbsp;Club</strong></a>&nbsp;Running&nbsp;Community
+<a href="https://marketplace.visualstudio.com/items?itemName=romezvz.nox-graphite"><img src="assets/cards/nox-graphite.svg" width="372" alt="NOX Graphite — VS Code Theme"></a><a href="https://rove.romezvz.com"><img src="assets/cards/rove.svg" width="372" alt="RØVE Run Club — Running Community"></a>
 </p>
